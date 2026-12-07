@@ -1,0 +1,9 @@
+﻿## 5. Limitations
+
+Several methodological and environmental constraints should be considered when interpreting these empirical findings:
+
+1. **Last-Mile Wi-Fi Medium Contention:** All measurements were collected over a residential IEEE 802.11 Wi-Fi connection rather than wired Ethernet. Wireless channel contention (CSMA/CA), frame retransmissions, and radio power-save wake-up cycles introduce local latency spikes—most visibly in the `es_mad` distribution (`4.55 ms` min vs. `130.48 ms` max) and the `payload_measurements.csv` tail latencies (`> 280 ms`).
+2. **Off-Peak Time-of-Day Bias:** Both datasets were recorded during quiet overnight hours in Madrid (`01:27–01:35 UTC` / `02:27–02:35 CET`), when residential access links and European/transoceanic transit backbones experience minimal load. Repeating the experiment during evening peak hours (`20:00–23:00 CET`) would likely increase queuing delay ($d_{\text{queue}}$), jitter, and packet loss.
+3. **Single Geographic Vantage Point and ISP:** Probes originated exclusively from a single residential ISP connection in Madrid. Peering agreements, international transit routes (such as the indirect path observed toward `jp_jaist`), and last-mile shaping policies vary significantly across providers and campus networks.
+4. **Great-Circle Distance Approximation:** Theoretical propagation delays were computed from spherical Haversine coordinates rather than physical submarine and terrestrial fiber route lengths, which are typically $1.3\times$–$2.0\times$ longer due to geographic topography and cable landing constraints.
+5. **Operating System DNS Caching:** Because all 40 runs per server executed sequentially from the same client without flushing the local DNS resolver cache, only Run 1 captured cold recursive resolution latency, whereas Runs 2–40 measured local cache hits (`~0.44 ms`).

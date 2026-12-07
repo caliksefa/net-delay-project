@@ -1,0 +1,7 @@
+server_id,region,city,host,distance_km,theo_prop_ms,theo_min_rtt_ms,total_runs,success_runs,failed_rate_pct,dns_median_ms,tls_median_ms,ttfb_median_ms,rtt_min_ms,rtt_q1_ms,rtt_median_ms,rtt_q3_ms,rtt_mean_ms,rtt_std_ms,rtt_iqr_ms,rtt_p95_ms,rtt_max_ms,jitter_avg_ms,jitter_rfc3550_ms,excess_delay_ms,stretch_ratio
+es_mad,Spain,Madrid,www.rediris.es,2.83,0.014,0.028,40,40,0.0,0.451,19.614,10.992,4.548,18.378,23.925,27.118,24.944,20.325,8.74,47.811,130.478,17.739,14.846,23.897,
+de_erl,Central Europe,Erlangen,www.fau.de,1537.55,7.688,15.375,40,40,0.0,0.418,51.868,93.528,36.679,51.449,58.999,68.439,62.627,18.278,16.99,107.902,118.594,20.382,16.985,43.624,3.837
+tr_ist,Eastern Europe,Istanbul,www.itu.edu.tr,2741.29,13.706,27.413,40,40,0.0,0.45,64.478,123.617,60.08,63.065,74.266,81.043,73.641,9.495,17.979,86.12,95.816,12.326,10.206,46.853,2.709
+us_mit,North America,"Cambridge, MA",mirrors.mit.edu,5473.24,27.366,54.732,40,40,0.0,0.43,118.887,226.03,110.451,125.603,130.146,134.763,131.156,10.879,9.16,148.52,162.715,10.778,10.73,75.414,2.378
+jp_jaist,East Asia,"Nomi, Ishikawa",ftp.jaist.ac.jp,10556.54,52.783,105.565,40,40,0.0,0.443,579.216,592.522,270.786,289.134,298.688,310.79,299.252,15.022,21.656,318.034,336.012,16.292,14.679,193.123,2.829
+au_aarnet,Oceania,Brisbane,mirror.aarnet.edu.au,17443.25,87.216,174.432,40,40,0.0,0.448,299.22,603.561,291.078,304.514,312.863,318.048,314.047,18.471,13.534,339.598,400.943,18.965,17.045,138.431,1.794

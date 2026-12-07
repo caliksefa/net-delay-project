@@ -1,0 +1,7 @@
+server_id,city,distance_km,r_up_median_mbps,r_down_median_mbps,d_trans_req_ms,d_trans_resp_ms,theo_min_rtt_ms,theo_a4_total_ms,trans_share_pct,prop_share_pct
+es_mad,Madrid,2.83,249.91,278.32,16.39,0.059,0.028,16.477,99.83,0.17
+de_erl,Erlangen,1537.55,249.91,278.32,16.39,0.059,15.376,31.825,51.69,48.31
+tr_ist,Istanbul,2741.29,249.91,278.32,16.39,0.059,27.413,43.862,37.5,62.5
+us_mit,"Cambridge, MA",5473.24,249.91,278.32,16.39,0.059,54.732,71.181,23.11,76.89
+jp_jaist,"Nomi, Ishikawa",10556.54,249.91,278.32,16.39,0.059,105.565,122.014,13.48,86.52
+au_aarnet,Brisbane,17443.25,249.91,278.32,16.39,0.059,174.433,190.882,8.62,91.38
