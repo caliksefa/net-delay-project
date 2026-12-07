@@ -1,0 +1,86 @@
+{
+  "origin": {
+    "city": "Madrid",
+    "country": "Spain",
+    "lat": 40.4168,
+    "lon": -3.7038
+  },
+  "fiber_speed_m_per_s": 200000000,
+  "experiment": {
+    "runs_per_server": 40,
+    "delay_between_s": 0.5,
+    "timeout_s": 5.0
+  },
+  "question_a4": {
+    "request_bytes": 512000,
+    "response_bytes": 2048
+  },
+  "servers": [
+    {
+      "id": "es_mad",
+      "region": "Spain",
+      "city": "Madrid",
+      "host": "www.rediris.es",
+      "port": 443,
+      "path": "/",
+      "lat": 40.4400,
+      "lon": -3.6900,
+      "verified_non_cdn": false
+    },
+    {
+      "id": "de_erl",
+      "region": "Central Europe",
+      "city": "Erlangen",
+      "host": "www.fau.de",
+      "port": 443,
+      "path": "/",
+      "lat": 49.5975,
+      "lon": 11.0044,
+      "verified_non_cdn": false
+    },
+    {
+      "id": "tr_ist",
+      "region": "Eastern Europe",
+      "city": "Istanbul",
+      "host": "www.itu.edu.tr",
+      "port": 443,
+      "path": "/",
+      "lat": 41.1055,
+      "lon": 29.0250,
+      "verified_non_cdn": false
+    },
+    {
+      "id": "us_ny",
+      "region": "North America",
+      "city": "New York",
+      "host": "www.columbia.edu",
+      "port": 443,
+      "path": "/",
+      "lat": 40.8075,
+      "lon": -73.9626,
+      "verified_non_cdn": false
+    },
+    {
+      "id": "jp_tyo",
+      "region": "East Asia",
+      "city": "Tokyo",
+      "host": "www.u-tokyo.ac.jp",
+      "port": 443,
+      "path": "/",
+      "lat": 35.7127,
+      "lon": 139.7620,
+      "verified_non_cdn": false
+    },
+    {
+      "id": "au_mel",
+      "region": "Oceania",
+      "city": "Melbourne",
+      "host": "www.unimelb.edu.au",
+      "port": 443,
+      "path": "/",
+      "lat": -37.7983,
+      "lon": 144.9610,
+      "verified_non_cdn": false
+    }
+  ]
+}
